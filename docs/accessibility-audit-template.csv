@@ -1,0 +1,6 @@
+Issue,Category,Priority,WCAG Reference,Recommendation,Status,Evidence
+Keyboard navigation,Navigation,High,2.1.1 / 2.4.3,Ensure keyboard access and visible focus indicators,Pending manual verification,Not captured
+Image alternative text,Images,Medium,1.1.1,Provide meaningful alt text for informative images,Pending manual verification,Not captured
+Color contrast,UI Design,High,1.4.3 / 1.4.11,Maintain sufficient text and UI contrast,Pending manual verification,Not captured
+Form accessibility,Forms,High,1.3.1 / 3.3.2,Add proper labels and clear validation messages,Pending manual verification,Not captured
+Responsive design,Layout,Medium,1.4.10,Ensure content works at different screen sizes,Pending manual verification,Not captured

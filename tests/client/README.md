@@ -1,0 +1,1 @@
+Add frontend component and accessibility tests here (for example, Vitest + Testing Library + axe-core).\n
